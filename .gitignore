@@ -1,0 +1,11 @@
+# Saídas e dados gerados: regenere com os scripts
+Q2/rede.txt
+Q2/historico.txt
+Q2/relatorio.txt
+Q2/dados/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
