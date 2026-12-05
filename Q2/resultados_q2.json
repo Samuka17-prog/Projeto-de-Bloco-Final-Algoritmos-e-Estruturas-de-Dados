@@ -1,0 +1,89 @@
+{
+  "ambiente": {
+    "python": "3.14.5",
+    "sistema": "Windows-11-10.0.26200-SP0",
+    "processador": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD"
+  },
+  "cenarios": [
+    {
+      "cenario": "A",
+      "municipios": 100,
+      "conexoes": 500,
+      "tempo_total_s": 0.0009962000003724825,
+      "tempo_leitura_s": 0.0003949999991164077,
+      "tempo_kruskal_s": 0.00015330000132962596,
+      "memoria_pico_mb": 0.16506671905517578,
+      "selecionadas": 99,
+      "descartadas": 401,
+      "custo_final": 11831,
+      "custo_todas": 245177,
+      "grupos_finais": 1,
+      "viavel": true
+    },
+    {
+      "cenario": "B",
+      "municipios": 5000,
+      "conexoes": 25000,
+      "tempo_total_s": 0.03908459999911429,
+      "tempo_leitura_s": 0.01561039999978675,
+      "tempo_kruskal_s": 0.016932000000451808,
+      "memoria_pico_mb": 4.956439971923828,
+      "selecionadas": 4999,
+      "descartadas": 20001,
+      "custo_final": 599658,
+      "custo_todas": 12539345,
+      "grupos_finais": 1,
+      "viavel": true
+    },
+    {
+      "cenario": "C",
+      "municipios": 50000,
+      "conexoes": 250000,
+      "tempo_total_s": 0.5570210000005318,
+      "tempo_leitura_s": 0.17052280000098108,
+      "tempo_kruskal_s": 0.3544552000003023,
+      "memoria_pico_mb": 52.979312896728516,
+      "selecionadas": 49999,
+      "descartadas": 200001,
+      "custo_final": 5930634,
+      "custo_todas": 125069228,
+      "grupos_finais": 1,
+      "viavel": true
+    }
+  ],
+  "desconexa": {
+    "cenario": "desconexa",
+    "municipios": 5000,
+    "conexoes": 25000,
+    "tempo_total_s": 0.04395870000007562,
+    "tempo_leitura_s": 0.01737200000025041,
+    "tempo_kruskal_s": 0.018829299999197247,
+    "memoria_pico_mb": 5.136141777038574,
+    "selecionadas": 4998,
+    "descartadas": 20002,
+    "custo_final": 580798,
+    "custo_todas": 12464547,
+    "grupos_finais": 2,
+    "viavel": false
+  },
+  "otimizacoes": [
+    {
+      "variante": "compressão + rank",
+      "tempo_s": 0.38645919999908074,
+      "altura_maxima": 2,
+      "custo": 5930634
+    },
+    {
+      "variante": "só compressão",
+      "tempo_s": 0.4358394999999291,
+      "altura_maxima": 3,
+      "custo": 5930634
+    },
+    {
+      "variante": "só rank",
+      "tempo_s": 0.37867410000035306,
+      "altura_maxima": 7,
+      "custo": 5930634
+    }
+  ]
+}
