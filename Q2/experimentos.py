@@ -1,6 +1,4 @@
-"""Avaliação experimental da Q2: cenários A, B, C, rede desconexa e efeito das otimizações.
-
-Gera resultados_q2.json e resultados_q2.md.   python experimentos.py
+""" Gera resultados_q2.json e resultados_q2.md. python experimentos.py
 """
 import argparse
 import json
@@ -61,7 +59,6 @@ def rodar_cenario(nome, n, m, linhas, pasta, esperada_conexa):
 
 
 def comparar_otimizacoes(n, linhas):
-    """Mesma entrada, 3 variantes do Union-Find (sem parar cedo, para exercitar todas as arestas)."""
     arestas = [(c, a, b) for a, b, c in linhas]
     variantes = [("compressão + rank", True, True), ("só compressão", True, False),
                  ("só rank", False, True)]
